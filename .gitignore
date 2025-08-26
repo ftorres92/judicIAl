@@ -1,0 +1,20 @@
+# Ambiente virtual
+env/
+*.cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos sensíveis
+.env
+.env.*
+
+# Saídas e artefatos locais
+saidas/
+*.md.tmp
+
+# IDEs/Editor
+.DS_Store
+.idea/
+.vscode/
